@@ -1,35 +1,10 @@
-
-# Python
-__pycache__/
-*.py[cod]
-*.pyd
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-
-# Ambiente virtual Python
-.venv/
-venv/
-env/
-
-# Variáveis de ambiente e segredos
 .env
 .env.*
 !.env.example
-
-# Node.js e npm
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
 node_modules/
-npm-debug.log*
-.npm/
-
-# Configurações locais de editores
-.vscode/
-.idea/
-
-# Sistema operativo
 .DS_Store
-Thumbs.db
-Desktop.ini
-
-# Ficheiros de logs
-*.log

@@ -1,16 +1,16 @@
 {% extends "layout/base.html" %}
 
-{% block title %}Início | O meu portfólio{% endblock %}
+{% block title %}Início | {{ site.SITE_NAME }}{% endblock %}
 
 {% block content %}
 
-<header class="relative z-20 border-b border-white/[0.07]">
+<header id="site-header" class="site-header fixed inset-x-0 top-0 z-50 border-b border-white/[0.07]">
     <nav
-        class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-10"
+        class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-10"
         aria-label="Navegação principal"
     >
         <a href="#inicio" class="text-lg font-bold tracking-tight">
-            ChristianDev<span class="text-accent">.</span>
+            {{ site.SITE_NAME }}<span class="text-accent">.</span>
         </a>
 
         <button
@@ -105,7 +105,7 @@
 
                 <p class="mb-5 text-sm font-medium tracking-[0.25em]
                           text-accent uppercase">
-                    Olá, mundo. Eu sou Moisés Elias
+                    Olá, mundo. Eu sou {{ site.SITE_NAME }}
                 </p>
                 <div class="profile-frame reveal">
                     <div class="profile-frame__glow" aria-hidden="true"></div>
@@ -136,6 +136,13 @@
                         Explorar projetos
                         <span aria-hidden="true">↗</span>
                     </a>
+
+                    {% if site.SITE_CV_URL %}
+                    <a href="{{ site.SITE_CV_URL }}" target="_blank" rel="noopener noreferrer"
+                       class="rounded-full border border-white/15 px-6 py-3.5 font-medium text-gray-300 transition hover:border-accent/40 hover:text-white">
+                        Ver currículo ↗
+                    </a>
+                    {% endif %}
 
                     <a
                         href="#sobre"
@@ -799,7 +806,7 @@
 
                 <!-- E-mail -->
                 <a
-                    href="mailto:moiseshb777@gmail.com"
+                    href="mailto:{{ site.SITE_EMAIL }}"
                     class="group flex items-center gap-4 rounded-xl border border-white/10 bg-white/[0.02] p-5 transition duration-300 hover:border-accent/40 hover:bg-white/[0.04]"
                 >
                     <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg border border-accent/20 bg-accent/5 text-accent">
@@ -823,7 +830,7 @@
                     <span class="min-w-0">
                         <span class="block text-sm font-semibold">E-mail</span>
                         <span class="mt-1 block break-words text-sm text-muted group-hover:text-accent">
-                            moiseshb777@gmail.com <br>
+                            {{ site.SITE_EMAIL }}<br>
                             Envia-me uma mensagem
                         </span>
                     </span>
@@ -831,7 +838,7 @@
 
                 <!-- GitHub -->
                 <a
-                    href="https://github.com/moiseseliashb"
+                    href="{{ site.SITE_GITHUB }}"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="group flex items-center gap-4 rounded-xl border border-white/10 bg-white/[0.02] p-5 transition duration-300 hover:border-accent/40 hover:bg-white/[0.04]"
@@ -863,7 +870,7 @@
 
                 <!-- LinkedIn -->
                 <a
-                    href="https://www.linkedin.com/in/moisés-elias-117532351?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                    href="{{ site.SITE_LINKEDIN }}"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="group flex items-center gap-4 rounded-xl border border-white/10 bg-white/[0.02] p-5 transition duration-300 hover:border-accent/40 hover:bg-white/[0.04]"
@@ -894,9 +901,20 @@
                     </span>
                 </a>
 
+                {% if site.SITE_INSTAGRAM %}
+                <a href="{{ site.SITE_INSTAGRAM }}" target="_blank" rel="noopener noreferrer"
+                   class="group flex items-center gap-4 rounded-xl border border-white/10 bg-white/[0.02] p-5 transition duration-300 hover:border-accent/40 hover:bg-white/[0.04]">
+                    <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg border border-accent/20 bg-accent/5 text-accent" aria-hidden="true">◎</span>
+                    <span>
+                        <span class="block text-sm font-semibold">Instagram</span>
+                        <span class="mt-1 block text-sm text-muted group-hover:text-accent">Acompanha o meu trabalho</span>
+                    </span>
+                </a>
+                {% endif %}
+
                 <!-- WhatsApp -->
                 <a
-                    href="https://wa.me/244944343467"
+                    href="https://wa.me/{{ site.SITE_WHATSAPP }}"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="group flex items-center gap-4 rounded-xl border border-white/10 bg-white/[0.02] p-5 transition duration-300 hover:border-accent/40 hover:bg-white/[0.04]"
@@ -923,7 +941,7 @@
                         <span class="block text-sm font-semibold">WhatsApp</span>
                         <span class="mt-1 block text-sm text-muted group-hover:text-accent">
                             Fala comigo diretamente: <br>
-                            +244 944 343 467
+                            +{{ site.SITE_WHATSAPP[:3] }} {{ site.SITE_WHATSAPP[3:6] }} {{ site.SITE_WHATSAPP[6:] }}
                         </span>
                     </span>
                 </a>
