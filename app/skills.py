@@ -24,7 +24,7 @@ SKILLS = {
         {"name": "C", "level": "Básico"},
         {"name": "JavaScript", "level": "Básico"},
         {"name": "C#", "level": "Muito inicial"},
-        {"name": "TypeScript", "level": "Muito inicial"},
+        {"name": "TypeScript", "level": "Básico"},
     ],
     "Desenvolvimento Web": [
         {"name": "HTML", "level": "Avançado"},

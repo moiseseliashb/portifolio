@@ -39,8 +39,8 @@ PROJECTS = [
             "salas, rondas e participação de utilizadores."
         ),
         "technologies": ["NestJS", "TypeScript"],
-        "status": "Em desenvolvimento",
-        "symbol": "IK",
+        "status": "Em Planeamento",
+        "symbol": "IKbet",
         "featured": False,
         "url": None,
         "github": None,
@@ -53,11 +53,26 @@ PROJECTS = [
             "Uma ideia em desenvolvimento que representa a minha "
             "vontade de explorar novas possibilidades através da tecnologia."
         ),
-        "technologies": [],
-        "status": "Em planeamento",
+        "technologies": ["Python", "Flask", "Tailwind CSS"],
+        "status": "Desenvolvido",
         "symbol": "↻",
-        "featured": False,
-        "url": None,
+        "featured": True,
+        "url": infoao.site,
+        "github": None,
+    },
+    {
+        "name": "Cowbele",
+        "slug": "Mobilidade Urbana",
+        "category": "Projeto Para uso Nacional",
+        "description": (
+            "Uma ideia em desenvolvimento que representa a minha "
+            "ideia para uma forma de se mover por Angola."
+        ),
+        "technologies": ["NestJS", "TypeScript", "React Native"],
+        "status": "Em Desenvolvimento",
+        "symbol": "C .",
+        "featured": True,
+        "url": cowbelewebsite.vercel.app,
         "github": None,
     },
 ]
