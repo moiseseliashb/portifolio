@@ -57,7 +57,7 @@ PROJECTS = [
         "status": "Desenvolvido",
         "symbol": "↻",
         "featured": True,
-        "url": infoao.site,
+        "url": "https://infoao.site",
         "github": None,
     },
     {
@@ -72,7 +72,7 @@ PROJECTS = [
         "status": "Em Desenvolvimento",
         "symbol": "C .",
         "featured": True,
-        "url": cowbelewebsite.vercel.app,
+        "url": "https://cowbelewebsite.vercel.app",
         "github": None,
     },
 ]
